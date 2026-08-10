@@ -12,7 +12,7 @@ from src.main import (
 
 st.set_page_config(
     page_title="Dashboard Financeiro",
-    page_icon="📈",
+    page_icon="📊",
     layout="wide",
 )
 
