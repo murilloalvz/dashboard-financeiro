@@ -1,12 +1,20 @@
 # Dashboard Financeiro
 
-Aplicação web desenvolvida com Python, Pandas, Matplotlib e Streamlit para analisar receitas e despesas a partir de arquivos CSV.
+Dashboard web para **análise exploratória de receitas e despesas** a partir de arquivos CSV, desenvolvido com Python, Pandas, Matplotlib e Streamlit.
 
-O projeto transforma movimentações financeiras em indicadores, filtros, tabelas e gráficos. Também permite importar uma base própria e exportar os dados filtrados.
+A aplicação transforma movimentações financeiras em indicadores, filtros e visualizações interativas, permite analisar uma base própria e exportar os dados processados.
 
-## Demonstração online
+**[Acessar aplicação online](https://dashboard-financeiro-murilloalvz.streamlit.app/)**
 
-[Acessar o Dashboard Financeiro](https://dashboard-financeiro-murilloalvz.streamlit.app/)
+## O que este projeto demonstra
+
+- Manipulação e transformação de dados com Pandas
+- Validação e tratamento de arquivos CSV
+- Agregações e análise por categoria
+- Construção de indicadores financeiros
+- Visualização de dados com Matplotlib
+- Desenvolvimento e deploy de dashboard com Streamlit
+- Modularização de código Python
 
 ## Visão geral
 
@@ -15,28 +23,38 @@ O projeto transforma movimentações financeiras em indicadores, filtros, tabela
 ## Funcionalidades
 
 - Upload de arquivos CSV
-- Base de exemplo disponível ao abrir a aplicação
+- Base de exemplo para demonstração
 - Validação de arquivo vazio, estrutura e valores numéricos
 - Cálculo de receitas, despesas e saldo
-- Filtro de movimentações por categoria
+- Filtro por categoria
 - Análise de gastos por categoria
 - Gráficos de barras e distribuição percentual
 - Tabelas separadas de receitas e gastos
-- Download dos dados filtrados em CSV
+- Exportação dos dados filtrados em CSV
 
-## Tecnologias
+## Stack
 
-- Python
-- Pandas
-- Matplotlib
-- Streamlit
-- Git e GitHub
+**Python • Pandas • Streamlit • Matplotlib • Git/GitHub**
+
+## Fluxo da aplicação
+
+```text
+Arquivo CSV
+    ↓
+Validação e leitura com Pandas
+    ↓
+Filtro e transformação dos dados
+    ↓
+Indicadores + agregações
+    ↓
+Tabelas e visualizações
+    ↓
+Exportação CSV
+```
 
 ## Formato dos dados
 
-O CSV precisa conter, no mínimo, as colunas `Categoria` e `Valor`. Valores positivos são tratados como receitas e valores negativos como despesas.
-
-Exemplo:
+O arquivo precisa conter, no mínimo, as colunas `Categoria` e `Valor`. Valores positivos são tratados como receitas e valores negativos como despesas.
 
 ```csv
 Data,Categoria,Descricao,Valor
@@ -44,9 +62,9 @@ Data,Categoria,Descricao,Valor
 2026-06-02,Alimentação,Almoço,-35
 ```
 
-As colunas `Data` e `Descricao` são opcionais para os cálculos atuais, mas ajudam a contextualizar as movimentações exibidas nas tabelas.
+`Data` e `Descricao` são opcionais para os cálculos atuais, mas contextualizam as movimentações exibidas.
 
-## Estrutura do projeto
+## Estrutura
 
 ```text
 dashboard-financeiro/
@@ -61,62 +79,44 @@ dashboard-financeiro/
 └── requirements.txt
 ```
 
-## Como executar localmente
-
-Clone o repositório e entre na pasta:
+## Executando localmente
 
 ```bash
 git clone https://github.com/murilloalvz/dashboard-financeiro.git
 cd dashboard-financeiro
-```
-
-Crie o ambiente virtual:
-
-```bash
 python -m venv venv
 ```
 
-Ative o ambiente no Windows:
+Windows:
 
 ```powershell
 .\venv\Scripts\Activate.ps1
 ```
 
-No Linux ou macOS:
+Linux/macOS:
 
 ```bash
 source venv/bin/activate
 ```
 
-Instale as dependências e execute a aplicação:
+Depois:
 
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Outras telas
+## Mais telas
 
 ![Gráficos da análise](<images/Captura de tela_20-7-2026_12641_localhost-1.jpeg>)
 
 ![Filtros interativos](<images/Captura de tela_20-7-2026_12713_localhost.jpeg>)
 
-## Aprendizados
+## Principais aprendizados
 
-O projeto foi utilizado para praticar:
+Este projeto consolidou conceitos de DataFrames e Series, máscaras booleanas, `groupby`, modularização, validação de dados, tratamento de estados vazios, visualização e desenvolvimento de aplicações de dados.
 
-- Manipulação de DataFrames e Series
-- Filtragem com máscaras booleanas
-- Agregações com `groupby`
-- Modularização de código Python
-- Validação de dados e tratamento de estados vazios
-- Visualização de dados com Matplotlib
-- Desenvolvimento e deploy de aplicações com Streamlit
-- Controle de versão com Git e GitHub
-
-## Escopo futuro
-
-Possíveis evoluções, mantidas fora da versão atual para preservar o foco do projeto:
+## Possíveis evoluções
 
 - Filtro por período
 - Testes automatizados
@@ -125,7 +125,7 @@ Possíveis evoluções, mantidas fora da versão atual para preservar o foco do 
 
 ## Autor
 
-**Murillo Alves Lourenço**  
-Estudante de Análise e Desenvolvimento de Sistemas na FATEC Sorocaba.
+**Murillo Lourenço**  
+ADS — FATEC Sorocaba
 
-Interesses: Dados, Inteligência Artificial, Automação e Engenharia de Software.
+Foco em Dados, Inteligência Artificial e Automação.
