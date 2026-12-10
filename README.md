@@ -6,7 +6,7 @@ A aplicação transforma movimentações financeiras em indicadores, filtros e v
 
 **[Acessar aplicação online](https://dashboard-financeiro-murilloalvz.streamlit.app/)**
 
-## O que este projeto demonstra
+## O que o projeto faz
 
 - Manipulação e transformação de dados com Pandas
 - Validação e tratamento de arquivos CSV
@@ -112,10 +112,6 @@ streamlit run app.py
 
 ![Filtros interativos](<images/Captura de tela_20-7-2026_12713_localhost.jpeg>)
 
-## Principais aprendizados
-
-Este projeto consolidou conceitos de DataFrames e Series, máscaras booleanas, `groupby`, modularização, validação de dados, tratamento de estados vazios, visualização e desenvolvimento de aplicações de dados.
-
 ## Possíveis evoluções
 
 - Filtro por período
@@ -127,5 +123,3 @@ Este projeto consolidou conceitos de DataFrames e Series, máscaras booleanas, `
 
 **Murillo Lourenço**  
 ADS — FATEC Sorocaba
-
-Foco em Dados, Inteligência Artificial e Automação.
