@@ -6,16 +6,6 @@ A aplicação transforma movimentações financeiras em indicadores, filtros e v
 
 **[Acessar aplicação online](https://dashboard-financeiro-murilloalvz.streamlit.app/)**
 
-## O que o projeto faz
-
-- Manipulação e transformação de dados com Pandas
-- Validação e tratamento de arquivos CSV
-- Agregações e análise por categoria
-- Construção de indicadores financeiros
-- Visualização de dados com Matplotlib
-- Desenvolvimento e deploy de dashboard com Streamlit
-- Modularização de código Python
-
 ## Visão geral
 
 ![Visão geral do dashboard](<images/Captura de tela_20-7-2026_12610_localhost.jpeg>)
